@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOMentum - Your Proactive Mental Wellness Hub</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #7A6F82;
+            --secondary-color: #F8F4E3;
+            --accent-color: #B5A2A7;
+            --text-color: #333;
+            --light-text: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--secondary-color);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Hero Section --- */
+        .header {
+            background: var(--primary-color);
+            color: var(--light-text);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        /* --- Section Styling --- */
+        .section {
+            padding: 60px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .section-light {
+            background-color: #f8f8f8;
+        }
+        
+        .section h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+
+        /* --- Features Grid --- */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature-item {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-item h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .feature-item p {
+            font-size: 1rem;
+        }
+
+        /* --- Call to Action (CTA) --- */
+        .cta {
+            text-align: center;
+            background: var(--accent-color);
+            color: var(--light-text);
+            padding: 80px 0;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            color: var(--light-text);
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--light-text);
+        }
+
+        .cta-button {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #e8e2c7;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            text-align: center;
+            padding: 20px 0;
+            background: var(--primary-color);
+            color: var(--light-text);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>MOMentum</h1>
+            <p>Your Proactive Mental Wellness Hub</p>
+        </div>
+    </header>
+
+    <section id="problem" class="section">
+        <div class="container">
+            <h2>The Problem</h2>
+            <p>Motherhood, while beautiful, comes with immense challenges. Many mothers struggle with postpartum depression, anxiety, and a lack of continuous, proactive support. Existing solutions are fragmented and fail to address the core need for mental well-being in a holistic, preventative way.</p>
+        </div>
+    </section>
+
+    <section id="solution" class="section section-light">
+        <div class="container">
+            <h2>Our Solution</h2>
+            <p>MOMentum is a specialized digital platform that provides a holistic, AI-powered support system designed to be the first line of defense for maternal mental health.</p>
+            <div class="features">
+                <div class="feature-item">
+                    <h3>AI-Powered Predictive Care</h3>
+                    <p>Our unique AI engine analyzes user data to identify early signs of emotional distress and offers proactive, personalized wellness suggestions.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Verified Community</h3>
+                    <p>A safe, moderated space for mothers to connect, share experiences, and build a supportive network without judgment.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>On-Demand Experts</h3>
+                    <p>Get instant access to certified pediatricians, lactation consultants, nutritionists, and mental health therapists.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>SOS Feature</h3>
+                    <p>An emergency assistance button that provides a one-touch connection to a professional counselor or emergency services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Let's Drive the MOMentum Forward.</h2>
+            <p>Because every mom deserves a strong support system.</p>
+            <a href="#" class="cta-button">Join Our Waitlist</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MOMentum. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
